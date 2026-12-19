@@ -1,0 +1,88 @@
+{
+  "id": "REPLACE_WITH_EPISODE_SLUG",
+  "title": "REPLACE_WITH_USER_TITLE",
+  "fps": 30,
+  "showSubtitles": true,
+  "palette": {
+    "skyTop": "#d4d4d8",
+    "skyMid": "#e4e4e7",
+    "skyBottom": "#f4f4f5",
+    "groundTop": "#a1a1aa",
+    "groundBottom": "#71717a",
+    "structureColor": "#52525b",
+    "structureAccent": "#3f3f46",
+    "foliagePrimary": "#71717a",
+    "foliageSecondary": "#52525b",
+    "celestialColor": "#fafafa",
+    "fogColor": "#e4e4e7",
+    "inkColor": "#18181b",
+    "subtitleBg": "rgba(24, 24, 27, 0.78)",
+    "subtitleText": "#fafafa"
+  },
+  "characters": {
+    "character_a": {
+      "id": "character_a",
+      "name": "REPLACE_NAME",
+      "skin": "#d4d4d8",
+      "skinShadow": "#a1a1aa",
+      "hairColor": "#27272a",
+      "hairStyle": "short",
+      "facialHair": "none",
+      "wardrobe": {
+        "topStyle": "shirt-button",
+        "bottomStyle": "trousers",
+        "sleeveLength": "long",
+        "topColor": "#71717a",
+        "topSecondaryColor": "#a1a1aa",
+        "bottomColor": "#3f3f46",
+        "trimColor": "#e4e4e7",
+        "footwearColor": "#18181b"
+      },
+      "bodyScale": 1.0
+    }
+  },
+  "scenes": {
+    "scene_1": {
+      "id": "scene_1",
+      "name": "REPLACE_SCENE_NAME",
+      "preset": "minimal-stage",
+      "palette": {
+        "skyTop": "#d4d4d8",
+        "skyMid": "#e4e4e7",
+        "skyBottom": "#f4f4f5",
+        "groundTop": "#a1a1aa",
+        "groundBottom": "#71717a",
+        "structureColor": "#52525b",
+        "structureAccent": "#3f3f46",
+        "foliagePrimary": "#71717a",
+        "foliageSecondary": "#52525b",
+        "celestialColor": "#fafafa",
+        "fogColor": "#e4e4e7",
+        "inkColor": "#18181b"
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "shot_1",
+      "sceneId": "scene_1",
+      "syncToLine": "line_1",
+      "padAfterSec": 0.4,
+      "durationSec": 4.0,
+      "cameraStart": { "x": 1200, "y": 760, "zoom": 1.0 },
+      "cameraEnd": { "x": 1200, "y": 760, "zoom": 1.06 },
+      "actors": [
+        {
+          "characterId": "character_a",
+          "x": 1200,
+          "y": 1060,
+          "scale": 1.0,
+          "pose": "stand",
+          "expression": "neutral",
+          "speakingLineId": "line_1"
+        }
+      ],
+      "transitionIn": "fade"
+    }
+  ]
+}

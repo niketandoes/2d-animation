@@ -1,0 +1,35 @@
+{
+  "id": "REPLACE_WITH_EPISODE_SLUG",
+  "fps": 30,
+  "ttsBackend": "parler",
+  "initialPadSec": 0.4,
+  "outroPadSec": 1.5,
+  "lines": [
+    {
+      "id": "line_1",
+      "speaker": "character_a",
+      "language": "en",
+      "role": "narrator",
+      "fx": "normal",
+      "stylePrompt": "Jon's voice is clear, natural, and well-paced in a silent studio.",
+      "leadInSec": 0.0,
+      "pauseAfterSec": 0.45,
+      "text": "Replace with user-approved dialogue or narration."
+    }
+  ],
+  "bgmTracks": [
+    {
+      "type": "music-warm-pad",
+      "startSec": 0.0,
+      "gain": 0.45
+    }
+  ],
+  "sfxCues": [
+    {
+      "type": "sfx-whoosh",
+      "atLineStart": "line_1",
+      "offsetSec": -0.2,
+      "gain": 0.4
+    }
+  ]
+}

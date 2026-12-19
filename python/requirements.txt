@@ -1,0 +1,13 @@
+numpy>=2.0.0
+scipy>=1.14.0
+soundfile>=0.12.1
+edge-tts>=7.0.0
+google-genai>=1.0.0
+accelerate>=1.0.0
+sentencepiece>=0.2.0
+protobuf>=3.19.6
+transformers==4.46.1
+einops>=0.8.0
+argbind>=0.3.9
+descript-audio-codec>=1.0.0
+descript-audiotools>=0.7.2

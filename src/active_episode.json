@@ -1,0 +1,48 @@
+{
+  "id": "placeholder",
+  "title": "Blank Stage",
+  "fps": 30,
+  "showSubtitles": false,
+  "palette": {
+    "skyTop": "#d4d4d8",
+    "skyMid": "#e4e4e7",
+    "skyBottom": "#f4f4f5",
+    "groundTop": "#a1a1aa",
+    "groundBottom": "#71717a",
+    "structureColor": "#52525b",
+    "structureAccent": "#3f3f46",
+    "foliagePrimary": "#71717a",
+    "foliageSecondary": "#52525b",
+    "celestialColor": "#fafafa",
+    "fogColor": "#e4e4e7",
+    "inkColor": "#18181b"
+  },
+  "characters": {},
+  "scenes": {},
+  "shots": [
+    {
+      "id": "blank",
+      "durationSec": 2,
+      "scenery": {
+        "preset": "minimal-stage",
+        "palette": {
+          "skyTop": "#d4d4d8",
+          "skyMid": "#e4e4e7",
+          "skyBottom": "#f4f4f5",
+          "groundTop": "#a1a1aa",
+          "groundBottom": "#71717a",
+          "structureColor": "#52525b",
+          "structureAccent": "#3f3f46",
+          "foliagePrimary": "#71717a",
+          "foliageSecondary": "#52525b",
+          "celestialColor": "#fafafa",
+          "fogColor": "#e4e4e7",
+          "inkColor": "#18181b"
+        }
+      },
+      "cameraStart": { "x": 1200, "y": 700, "zoom": 1.0 },
+      "cameraEnd": { "x": 1200, "y": 700, "zoom": 1.0 },
+      "actors": []
+    }
+  ]
+}

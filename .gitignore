@@ -1,0 +1,10 @@
+.env
+.venv/
+node_modules/
+out/
+episodes/*
+!episodes/.gitkeep
+public/episodes/
+config/engine_settings.json
+__pycache__/
+*.pyc

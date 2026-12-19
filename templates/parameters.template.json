@@ -1,0 +1,27 @@
+{
+  "id": "REPLACE_WITH_EPISODE_SLUG",
+  "idea": "REPLACE_WITH_USER_IDEA",
+  "genre": "REPLACE_WITH_USER_GENRE",
+  "targetLengthSec": 60,
+  "language": "en",
+  "aspectRatios": ["16x9"],
+  "fps": 30,
+  "showSubtitles": true,
+  "voiceEngine": "parler",
+  "palette": {
+    "skyTop": "#d4d4d8",
+    "skyMid": "#e4e4e7",
+    "skyBottom": "#f4f4f5",
+    "groundTop": "#a1a1aa",
+    "groundBottom": "#71717a",
+    "structureColor": "#52525b",
+    "structureAccent": "#3f3f46",
+    "foliagePrimary": "#71717a",
+    "foliageSecondary": "#52525b",
+    "celestialColor": "#fafafa",
+    "fogColor": "#e4e4e7",
+    "inkColor": "#18181b",
+    "subtitleBg": "rgba(24, 24, 27, 0.78)",
+    "subtitleText": "#fafafa"
+  }
+}
